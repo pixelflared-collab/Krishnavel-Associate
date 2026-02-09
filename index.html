@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishnavel Associates</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI', sans-serif;
+background:#f4f7fb;
+}
+
+/* NAVBAR */
+
+nav{
+background:white;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:12px 40px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+height:45px;
+}
+
+.logo h2{
+color:#0a3d62;
+margin:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#0a3d62;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:orange;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+url("https://images.unsplash.com/photo-1554224155-6726b3ff858f");
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:160px 20px;
+animation:fadeIn 1.5s;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+letter-spacing:1px;
+opacity:0.9;
+}
+
+/* Catchy Caption */
+
+.tagline{
+margin-top:15px;
+font-size:22px;
+color:orange;
+font-weight:bold;
+}
+
+.hero button{
+padding:15px 35px;
+margin-top:25px;
+background:orange;
+border:none;
+color:white;
+font-size:17px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+background:#ff8c00;
+}
+
+/* SERVICES */
+
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.service-box{
+background:white;
+width:260px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+transition:0.4s;
+}
+
+.service-box:hover{
+transform:translateY(-10px);
+}
+
+.service-box h3{
+color:#0a3d62;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a3d62;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+<img src="logo.png">
+<h2>KVA</h2>
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>KRISHNAVEL ASSOCIATES</h1>
+
+<p>Professional Tally & Accounting Experts</p>
+
+<div class="tagline">
+"Accuracy. Trust. Business Growth."
+</div>
+
+<button onclick="window.location.href='tel:6382298041'">
+Call Now
+</button>
+
+</div>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service-box">
+<h3>Book Keeping</h3>
+<p>Daily & Monthly Accounts Handling</p>
+</div>
+
+<div class="service-box">
+<h3>Weekly Maintenance</h3>
+<p>Regular Account Monitoring</p>
+</div>
+
+<div class="service-box">
+<h3>Accounting Advisory</h3>
+<p>Financial Business Guidance</p>
+</div>
+
+<div class="service-box">
+<h3>GST Filing</h3>
+<p>Accurate Return Filing</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 KRISHNAVEL ASSOCIATES
+</footer>
+
+<a class="whatsapp" href="https://wa.me/916382298041">
+WhatsApp
+</a>
+
+</body>
+</html>
